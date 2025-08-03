@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa do Tesouro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Tela Principal -->
+        <div id="main-screen" class="screen active">
+            <div class="header">
+                <h1 id="main-title">Mapa do Aniversário de Namoro</h1>
+                <p class="subtitle">Resolva todos os enigmas para chegar ao destino<br>Boa sorte!</p>
+            </div>
+            
+            <div class="grid-container">
+                <div class="question-grid" data-question="1">
+                    <div class="lock-icon">🗝️</div>
+                    <div class="question-label">1° Enigma</div>
+                    <button class="open-btn">Abrir</button>
+                </div>
+                
+                <div class="question-grid" data-question="2">
+                    <div class="lock-icon">🗝️</div>
+                    <div class="question-label">2° Enigma</div>
+                    <button class="open-btn">Abrir</button>
+                </div>
+                
+                <div class="question-grid" data-question="3">
+                    <div class="lock-icon">🗝️</div>
+                    <div class="question-label">3° Enigma</div>
+                    <button class="open-btn">Abrir</button>
+                </div>
+                
+                <div class="question-grid" data-question="4">
+                    <div class="lock-icon">🗝️</div>
+                    <div class="question-label">4° Enigma</div>
+                    <button class="open-btn">Abrir</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tela de Parabéns -->
+        <div id="congratulations-screen" class="screen">
+            <div class="header">
+                <h1 id="main-title">A jornada foi longa, e tua alma permaneceu firme. O reconhecimento é eterno</h1>
+                <p class="subtitle">O desfecho desta jornada repousa oculto no cofre de ferro sobre rodas,<br>onde os segredos aguardam no silêncio do porvir...</p>
+            </div>
+            
+            <div class="map-container">
+                <div class="treasure-map completed"></div>
+            </div>
+            
+            <div class="congratulations">
+                <h2>Parabéns!</h2>
+                <p>Feliz 3 anos pra nós vida S2 </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Pergunta -->
+    <div id="question-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-btn">&times;</button>
+            <div class="modal-map-background">
+                <img id="modal-image" src="" alt="" style="display: none;">
+            </div>
+            <div class="question-container">
+                <div class="question-header">
+                    <div class="lock-icon">🗝️</div>
+                    <h3 id="question-title">1° Enigma</h3>
+                </div>
+                <p id="question-text">Diante de um belo banquete, qual seria o termo que os companheiros pronunciam ao provar algo verdadeiramente sublime?</p>
+                <div class="input-container">
+                    <p class="input-label">Responda...</p>
+                    <input type="text" id="answer-input" placeholder="">
+                    <button id="submit-answer">Desbloquear</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
